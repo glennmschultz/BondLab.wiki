@@ -11,6 +11,5 @@ Following the financial crisis there was a call on the part of the investment ma
 
 * The proposal recommended Python and as a result the conversation pivoted from the viability of open source to one regarding the choice of programming language
 
-## Bond Lab Master versus the Bond Lab X branch.  
+## Bond Lab Structuring
 
-Please develop on the Bond Lab X branch.  The Bond Lab master is the prototype of Bond Lab used for the book _Investing in Mortgage Backed and Asset Backed Securities_.  The primary differences are in the class definitions of MBSDetails, and REMIC related classes.  The Bond Lab X classes include more definitions (slots).  In addition, the REMIC analytics and waterfall logic has been taken out of Bond Lab X.  The plan is to refactor the waterfall using data.tree.  Ultimately, Bond Lab will be merged to Bond Lab X and BondLabX will be merged back into BondLab.
