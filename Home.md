@@ -11,5 +11,5 @@ Following the financial crisis there was a call on the part of the investment ma
 
 * The proposal recommended Python and as a result the conversation pivoted from the viability of open source to one regarding the choice of programming language
 
-## Bond Lab Structuring
+
 
