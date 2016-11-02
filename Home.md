@@ -1,9 +1,7 @@
-![](http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118944003.html)# Welcome to the Bond Lab R® version wiki!
+# Welcome to the Bond Lab R® version wiki!
 
 Bond Lab is open source analytics for the analysis of Mortgage-Backed and Asset-Backed Securities.  The Bond Lab software was written to support the analytics presented in my book _Investing in Mortgage-Backed and Asset Backed Securities Using R and Open Source Analytics_
 
-
- 
 ![]http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118944003.html
 
 ## Inception of Bond Lab
