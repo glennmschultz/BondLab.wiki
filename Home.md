@@ -2,6 +2,7 @@
 
 Bond Lab is open source analytics for the analysis of Mortgage-Backed and Asset-Backed Securities.  The Bond Lab software was written to support the analytics presented in my book _Investing in Mortgage-Backed and Asset Backed Securities Using R and Open Source Analytics_
 
+![](http://media.wiley.com/product_data/coverImage300/03/11189440/1118944003.jpg)
 http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118944003.html
 
 ## Inception of Bond Lab
