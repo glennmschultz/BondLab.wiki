@@ -2,7 +2,7 @@
 
 Bond Lab is open source analytics for the analysis of Mortgage-Backed and Asset-Backed Securities.  The Bond Lab software was written to support the analytics presented in my book _Investing in Mortgage-Backed and Asset Backed Securities Using R and Open Source Analytics_
 
-![http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118944003.html]
+http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118944003.html
 
 ## Inception of Bond Lab
 Following the financial crisis there was a call on the part of the investment management industry through the structured finance industry group (SFIG) to create open source bond payment rules, commonly referred to as waterfalls.  Although well intentioned the proposal was misguided for the following reasons.
