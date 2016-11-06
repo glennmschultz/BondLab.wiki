@@ -19,4 +19,4 @@ Following the financial crisis there was a call on the part of the investment ma
 
      PriceTypes - The PriceTypes class accepts price as a character input (either decimal (.) or 32nds (-) and  
      convert the character string to the following PriceDecimal (numeric), PriceBasis (numeric), Price32nds  
-     (character), PriceDecimalString. 
+     (character), PriceDecimalString (character). 
