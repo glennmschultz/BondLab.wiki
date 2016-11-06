@@ -13,4 +13,8 @@ Following the financial crisis there was a call on the part of the investment ma
 
 * The proposal recommended Python and as a result the conversation pivoted from the viability of open source to one regarding the choice of programming language
 
-# BondLab introduces new classes to R bespoke for the analysis of bonds and mortgage- and asset-backed securities.
+# BondLab Classes
+
+## Classes Related to Value
+
+     * PriceTypes
