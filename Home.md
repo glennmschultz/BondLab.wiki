@@ -17,4 +17,6 @@ Following the financial crisis there was a call on the part of the investment ma
 
 ## Classes Related to Value
 
-     * PriceTypes
+     PriceTypes - The PriceTypes class accepts price as a character input (either decimal (.) or 32nds (-) and  
+     convert the character string to the following PriceDecimal (numeric), PriceBasis (numeric), Price32nds  
+     (character), PriceDecimalString. 
