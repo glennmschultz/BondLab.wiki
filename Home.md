@@ -15,8 +15,17 @@ Following the financial crisis there was a call on the part of the investment ma
 
 # BondLab Classes
 
-## Classes Related to Valuation
+## Classes Conversion Classes
+
+Conversion classes are used to convert values passed to the investor into those values used in computation.
 
      PriceTypes - The PriceTypes class accepts price as a character input (either decimal (.) or 32nds (-) and  
      convert the character string to the following PriceDecimal (numeric), PriceBasis (numeric), Price32nds  
-     (character), PriceDecimalString (character). 
+     (character), PriceDecimalString (character).
+ 
+     Coupontypes = CouponTypes class accepts coupon as numeric decimal and converts the value to the following
+     CouponBasis (numeric) and CouponDecimalString (character).
+
+     
+
+ 
