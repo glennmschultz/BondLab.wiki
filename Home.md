@@ -15,7 +15,7 @@ Following the financial crisis there was a call on the part of the investment ma
 
 # BondLab Classes
 
-## Classes Conversion Classes
+## Conversion Classes
 
 Conversion classes are used to convert values passed to the investor into those values used in computation.
 
