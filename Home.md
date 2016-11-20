@@ -17,14 +17,16 @@ Following the financial crisis there was a call on the part of the investment ma
 
 ## Conversion Classes
 
-Conversion classes are used to convert values passed to the investor into those values used in computation.
+Conversion classes are used to convert values passed to the investor into those values used in computation. Examples of conversion classes are: 
 
      PriceTypes - The PriceTypes class accepts price as a character input (either decimal (.) or 32nds (-) and  
      convert the character string to the following PriceDecimal (numeric), PriceBasis (numeric), Price32nds  
      (character), PriceDecimalString (character).
  
-     Coupontypes = CouponTypes class accepts coupon as numeric decimal and converts the value to the following
+     CouponTypes - CouponTypes class accepts coupon as numeric decimal and converts the value to the following
      CouponBasis (numeric) and CouponDecimalString (character).
+
+A conversion class can be identified by the trailing Types.
 
      
 
