@@ -15,6 +15,7 @@ Following the financial crisis there was a call on the part of the investment ma
 
 # Bond Lab Valuation Framework
 ![](https://github.com/glennmschultz/BondLab/blob/master/vignettes/framework.png)
+Source: Investing in Mortgage Backed and Asset Backed Securities, Financial Modeling Using R and Open Source Analytics.
 
 # Bond Lab Classes
 
